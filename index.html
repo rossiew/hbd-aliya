@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="is-locked">
+  <div class="opening-screen" id="openingScreen" aria-labelledby="openingTitle">
+    <div class="opening-pixels" aria-hidden="true">
+      <span class="pixel-star opening-star-one"></span>
+      <span class="pixel-star opening-star-two"></span>
+      <span class="pixel-heart opening-heart-one"></span>
+      <span class="pixel-heart opening-heart-two"></span>
+      <span class="confetti-bit bit-one"></span>
+      <span class="confetti-bit bit-two"></span>
+      <span class="confetti-bit bit-three"></span>
+    </div>
+
+    <div class="opening-panel">
+      <p class="opening-label">Pixel Birthday Mail</p>
+      <h1 id="openingTitle">Happy Birthday</h1>
+      <p>A special surprise is waiting for you</p>
+      <button class="open-button" type="button" id="openSurpriseButton">
+        Open Birthday Surprise
+      </button>
+    </div>
+  </div>
+
+  <audio id="birthdayMusic" loop preload="auto">
+    <source src="Cute_Baby_-_Happy_Birthday_Song_77800968.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="birthday-card" id="birthdayCard">
+    <section class="hero" aria-labelledby="birthday-title">
+      <div class="pixel-sky" aria-hidden="true">
+        <span class="pixel-star star-one"></span>
+        <span class="pixel-star star-two"></span>
+        <span class="pixel-star star-three"></span>
+        <span class="pixel-heart heart-one"></span>
+        <span class="pixel-heart heart-two"></span>
+        <span class="pixel-heart heart-three"></span>
+        <span class="pixel-heart heart-four"></span>
+        <span class="confetti-bit hero-bit-one"></span>
+        <span class="confetti-bit hero-bit-two"></span>
+        <span class="confetti-bit hero-bit-three"></span>
+        <span class="confetti-bit hero-bit-four"></span>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">A sweet little birthday surprise</p>
+        <h1 id="birthday-title">Happy Birthday, Star!</h1>
+        <p class="message">
+          May your day feel soft, bright, magical, and full of love. You deserve
+          every pink sparkle, every warm smile, and every beautiful wish today.
+        </p>
+
+        <div class="actions">
+          <button class="music-button is-playing" type="button" id="musicButton" aria-pressed="true">
+            <span class="button-icon" aria-hidden="true"></span>
+            Pause Music
+          </button>
+          <span class="music-note" id="musicStatus">Music starts after opening the surprise</span>
+        </div>
+      </div>
+
+      <div class="pixel-stage" aria-label="Birthday scene with a framed main character image">
+        <div class="balloon balloon-left"></div>
+        <div class="balloon balloon-right"></div>
+
+        <figure class="character-frame">
+          <span class="frame-sparkle sparkle-top" aria-hidden="true"></span>
+          <span class="frame-sparkle sparkle-bottom" aria-hidden="true"></span>
+          <img
+            src="https://i.pinimg.com/736x/02/21/23/02212359c5c8fcc6e725bbdb2ab14ce1.jpg"
+            alt="Birthday main character"
+          >
+          <figcaption>Birthday Queen🎀</figcaption>
+        </figure>
+
+        <div class="cake" aria-label="Pink birthday cake">
+          <div class="candle">
+            <span class="flame"></span>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-body">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="plate"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish-grid" aria-label="Birthday wishes">
+      <article class="wish-tile">
+        <span class="tile-icon"></span>
+        <h2>Soft Joy</h2>
+        <p>Today is all about tiny happy moments that glow bigger than candles.</p>
+      </article>
+      <article class="wish-tile">
+        <span class="tile-icon sparkle-tile"></span>
+        <h2>Pink Magic</h2>
+        <p>Let every wish land gently and turn into something beautiful.</p>
+      </article>
+      <article class="wish-tile">
+        <span class="tile-icon cake-tile"></span>
+        <h2>Forever Loved</h2>
+        <p>You are cherished, celebrated, and wonderfully unforgettable.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
